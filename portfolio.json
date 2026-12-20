@@ -96,7 +96,18 @@
         "props"
       ],
       "director": "Director: Jared Watson\nScenic Design: Alan Berry\nProperties Design: Kaeleigh Graham\nLighting Design: Kennedy Wilcher\nCostume Design: Sofia Poliakova and Caroline Armagost",
-      "description": "Assistant properties work. I assisted the properties designer in gathering, sourcing, and creating props for this production. Helping to create small props, and also building a stylized bow and arrow for the show."
+      "description": "Assistant properties work. I assisted the properties designer in gathering, sourcing, and creating props for this production. Helping to create small props, and also building a stylized bow and arrow for the show.",
+      "images": [
+        "/images/image-1.jpeg",
+        "/images/image-2.jpeg",
+        "/images/image.jpeg",
+        "/images/image-3.jpeg",
+        "/images/image-4.jpeg",
+        "/images/image-5.jpeg",
+        "/images/image-6.jpeg",
+        "/images/image-7.jpeg",
+        "/images/image-8.jpeg"
+      ]
     }
   ],
   "skills": [
@@ -142,9 +153,7 @@
       "items": [
         "Props team leadership",
         "Task delegation",
-        "Prop storage organization & inventory",
-        "Technical rehearsals",
-        "Strike"
+        "Prop storage organization & inventory"
       ]
     },
     {
@@ -160,11 +169,17 @@
       ]
     },
     {
-      "group": "Shop & Stage Combat",
+      "group": "Shop Skills",
       "items": [
         "Power tools",
         "Hand tools",
         "Surface preparation & finishing",
+        "Painting"
+      ]
+    },
+    {
+      "group": "Stage Combat",
+      "items": [
         "Stage combat experience",
         "Fight choreography experience",
         "Stage combat weapon maintenance"
