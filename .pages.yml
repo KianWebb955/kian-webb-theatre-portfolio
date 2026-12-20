@@ -59,7 +59,7 @@ content:
             label: Production photographs
             type: image
             options:
-              multiple: { max: 40 }
+              multiple: { max: 100 }
               unique: true
       - name: skills
         label: Skills
