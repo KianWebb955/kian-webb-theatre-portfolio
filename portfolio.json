@@ -1,9 +1,9 @@
 {
   "name": "Kian Webb",
-  "subtitle": "Properties - Scenic Art - Technical Theatre",
+  "subtitle": "Properties • Scenic Art • Technical Theatre",
   "location": "Shreveport, Louisiana",
   "email": "kianlokiwebb@gmail.com",
-  "intro": "I’m a theatre artist focused on properties, fabrication, and scenic art. My work combines practical problem solving with a hands on approach to building, finishing, and supporting the visual aspect of a production.",
+  "intro": "I’m a theatre artist focused on properties, fabrication, and scenic art. My work combines practical problem-solving with a hands-on approach to building, finishing, and supporting the visual world of a production.",
   "education": "Theatre, Centenary College of Louisiana • Expected graduation May 2028",
   "productions": [
     {
@@ -14,20 +14,9 @@
       "roles": [
         "scenic"
       ],
-      "director": "Director: Logan Sledge\nScenic Design and Lighting Design: Kennedy Wilcher\nCostume Design: Shantell Gardner",
-      "description": "Scenic painting and art work supporting the production’s visual environment. My primary role on this production was advising on techniques that could be used to achieve a replica of our theatre's lobby floor. In terms of the practical paint work I did, I was tasked with replicating a look similar to dirt on the sides of a trap door that opens up as a gravestone. I also added the grass and fake flowers to the trap door..",
-      "images": [
-        "/images/tempimageubrxum.jpg",
-        "/images/everybody-updated-19.jpg",
-        "/images/everybody-updated-77.jpg",
-        "/images/everybody-updated-89.jpg",
-        "/images/everybody-updated-41.jpg",
-        "/images/everybody-updated-50.jpg",
-        "/images/everybody-updated-92.jpg",
-        "/images/tempimagevsidpn.jpg",
-        "/images/tempimageonx34b.jpg",
-        "/images/tempimageastqb0.jpg"
-      ]
+      "director": "Scenic Design: Kennedy Wilcher",
+      "description": "Scenic painting and art work supporting the production’s visual environment.",
+      "images": []
     },
     {
       "title": "How to Make Friends and Then Kill Them",
@@ -38,56 +27,9 @@
         "props",
         "scenic"
       ],
-      "director": "Direction: Harrison Starrett\nTechnical Director: Emily Gray\nScenic Design: Mina Wendt\nLighting Design: Ash Avegno\nCostume Design: Shantell Gardner",
-      "description": "I was the Properties Designer and assisted in scenic art for the production. For this production I assisted the Scenic Designer in bringing the environment the characters inhabit to life, add set decorations that helped add an eerie look, along with sourcing over 100 bottles of alcohol and filling them with accurate mixtures that reflect their real world counterparts. I also assisted in painting over 300 of the almost 350 floor tiles on the set, and assisted in painting the shelves.",
-      "images": [
-        "/images/20261009-060334000-ios.jpg",
-        "/images/20261009-060320000-ios.jpg",
-        "/images/tempimagegrlddp.jpg",
-        "/images/screenshot-2026-12-20-at-1-42-29-am.png",
-        "/images/screenshot-2026-12-20-at-1-43-18-am.png",
-        "/images/screenshot-2026-12-20-at-1-43-42-am.png",
-        "/images/screenshot-2026-12-20-at-1-44-01-am.png",
-        "/images/screenshot-2026-12-20-at-1-44-19-am.png",
-        "/images/screenshot-2026-12-20-at-1-44-39-am.png",
-        "/images/screenshot-2026-12-20-at-1-45-06-am.png",
-        "/images/screenshot-2026-12-20-at-1-45-21-am.png",
-        "/images/screenshot-2026-12-20-at-1-46-03-am.png",
-        "/images/screenshot-2026-12-20-at-1-46-14-am.png",
-        "/images/screenshot-2026-12-20-at-1-47-12-am.png",
-        "/images/screenshot-2026-12-20-at-1-47-24-am.png",
-        "/images/screenshot-2026-12-20-at-1-47-46-am.png",
-        "/images/screenshot-2026-12-20-at-1-48-25-am.png",
-        "/images/screenshot-2026-12-20-at-1-48-40-am.png",
-        "/images/screenshot-2026-12-20-at-1-48-56-am.png",
-        "/images/screenshot-2026-12-20-at-1-49-08-am.png",
-        "/images/screenshot-2026-12-20-at-1-49-22-am.png",
-        "/images/screenshot-2026-12-20-at-1-49-28-am.png",
-        "/images/screenshot-2026-12-20-at-1-49-36-am.png",
-        "/images/screenshot-2026-12-20-at-1-50-00-am.png",
-        "/images/screenshot-2026-12-20-at-1-50-14-am.png",
-        "/images/screenshot-2026-12-20-at-1-50-33-am.png",
-        "/images/screenshot-2026-12-20-at-1-50-48-am.png",
-        "/images/screenshot-2026-12-20-at-1-51-05-am.png",
-        "/images/screenshot-2026-12-20-at-1-51-36-am.png",
-        "/images/screenshot-2026-12-20-at-1-51-57-am.png",
-        "/images/screenshot-2026-12-20-at-1-52-11-am.png",
-        "/images/screenshot-2026-12-20-at-1-52-35-am.png",
-        "/images/screenshot-2026-12-20-at-1-52-44-am.png",
-        "/images/screenshot-2026-12-20-at-1-52-57-am.png",
-        "/images/screenshot-2026-12-20-at-1-53-16-am.png",
-        "/images/tempimagex7ycuh.jpg",
-        "/images/tempimage34aenv.jpg",
-        "/images/tempimagewma5hw.jpg",
-        "/images/tempimagehdbern.jpg",
-        "/images/tempimagessh25f.jpg",
-        "/images/tempimagekjhvjt.jpg",
-        "/images/tempimageq7wvij.jpg",
-        "/images/tempimagebybnz9.jpg",
-        "/images/tempimagez8ctcz.jpg",
-        "/images/tempimage991tss.jpg",
-        "/images/tempimageyrtrz5.jpg"
-      ]
+      "director": "Properties direction: Harrison Starrett • Scenic Design: Mina Wendt",
+      "description": "Properties work and scenic art for the production. Add photographs and describe specific builds, finishes, and backstage work here.",
+      "images": []
     },
     {
       "title": "The Complete Works of William Shakespeare (Abridged) [Revised] [Again]",
@@ -97,34 +39,9 @@
       "roles": [
         "props"
       ],
-      "director": "Director: Anne Brown Peterson\nTechnical Director: Emily Gray\nScenic Design: Seth Taylor\nLighting Design: Kennedy Wilcher\nCostume Design: Caroline Armagost",
-      "description": "Properties design and helped support the scenic designer in sourcing and decorating the set. ",
-      "images": [
-        "/images/screenshot-2026-12-20-at-2-07-57-am.png",
-        "/images/screenshot-2026-12-20-at-2-08-22-am.png",
-        "/images/screenshot-2026-12-20-at-2-07-28-am.png",
-        "/images/screenshot-2026-12-20-at-2-06-19-am.png",
-        "/images/screenshot-2026-12-20-at-2-05-51-am.png",
-        "/images/screenshot-2026-12-20-at-2-05-10-am.png",
-        "/images/screenshot-2026-12-20-at-2-04-50-am.png",
-        "/images/screenshot-2026-12-20-at-2-04-29-am.png",
-        "/images/screenshot-2026-12-20-at-2-04-12-am.png",
-        "/images/screenshot-2026-12-20-at-2-06-26-am.png",
-        "/images/screenshot-2026-12-20-at-2-03-58-am.png",
-        "/images/tempimage4oxvy3.jpg",
-        "/images/tempimagejfc9k4.jpg",
-        "/images/tempimagejgpvyf.jpg",
-        "/images/tempimagediqf57.jpg",
-        "/images/tempimage2lwdjf.jpg",
-        "/images/tempimagepolegz.jpg",
-        "/images/tempimageguctml.jpg",
-        "/images/tempimagebkvcuh.jpg",
-        "/images/tempimage9uu9yf.jpg",
-        "/images/tempimage8skakv.jpg",
-        "/images/tempimagexcmmyv.jpg",
-        "/images/tempimagejsjqfj.jpg",
-        "/images/tempimagecok8y1.jpg"
-      ]
+      "director": "Director: Anne Brown Peterson",
+      "description": "Properties design and production support. Add photographs and notes about sourcing, construction, and finishing here.",
+      "images": []
     },
     {
       "title": "Men on Boats",
@@ -135,40 +52,9 @@
         "props",
         "scenic"
       ],
-      "director": "Director: Emma Greer \nScenic Design and Lighting Design: Kennedy Wilcher\nTechnical Director: Josh Talley\nCostume Design: Caroline Armagost",
-      "description": "Properties Design and scenic art. I assisted in decorating and painting the set, creating plants to go around the set, helping create and paint rocks used throughout the show, and helping to paint the set. I created and aged a variety of props to reflect the time period, sourcing and aging oars, creating a lightweight throwable barrel, aging pots, sourcing and painting a prop shotgun, and leading a team that created bags for each of the characters. I aged every bag individually, along with also helping assist costumes in aging a few pieces.",
-      "images": [
-        "/images/centenary-production-photos-men-on-boats-01.jpg",
-        "/images/centenary-production-photos-men-on-boats-24.jpg",
-        "/images/centenary-production-photos-men-on-boats-25.jpg",
-        "/images/centenary-production-photos-men-on-boats-15.jpg",
-        "/images/centenary-production-photos-men-on-boats-19.jpg",
-        "/images/centenary-production-photos-men-on-boats-31.jpg",
-        "/images/centenary-production-photos-men-on-boats-32.jpg",
-        "/images/centenary-production-photos-men-on-boats-09.jpg",
-        "/images/centenary-production-photos-men-on-boats-14.jpg",
-        "/images/centenary-production-photos-men-on-boats-26.jpg",
-        "/images/centenary-production-photos-men-on-boats-22.jpg",
-        "/images/tempimagecp3tle.jpg",
-        "/images/tempimagesvzwtl.jpg",
-        "/images/tempimagemizfvm.jpg",
-        "/images/tempimage2rqhqc.jpg",
-        "/images/tempimageruzsj2.jpg",
-        "/images/tempimagemqzj0f.jpg",
-        "/images/tempimagezzuzqy.jpg",
-        "/images/tempimagecptj2n.jpg",
-        "/images/tempimage5zqrzk.jpg",
-        "/images/tempimagei1kr1s.jpg",
-        "/images/tempimagemuyuha.jpg",
-        "/images/tempimagegs8rqa.jpg",
-        "/images/tempimage5yqnzw.jpg",
-        "/images/tempimagerdmtqg.jpg",
-        "/images/tempimagejky0wt.jpg",
-        "/images/tempimagee75qpk.jpg",
-        "/images/tempimageeub6vb.jpg",
-        "/images/tempimage5ugv8f.jpg",
-        "/images/tempimageutkb1h.jpg"
-      ]
+      "director": "Director: Emma Greer • Scenic Design: Kennedy Wilcher",
+      "description": "Properties and scenic art. Add photographs of the oars, barrel, pots, shotgun, aging, and other production work as desired.",
+      "images": []
     },
     {
       "title": "A Midsummer Night’s Dream",
@@ -178,61 +64,9 @@
       "roles": [
         "props"
       ],
-      "director": "Director: Logan Sledge\nTechnical Director: Alan Berry\nScenic Design: Seth Taylor\nLighting Design: Kennedy Wilcher\nCostume Design: Channing Hall",
-      "description": "Properties design. For this show I helped bring to life the fairy tale inspired world that the director was envisioning. This show had the interesting challenge of being done in an outside venue on campus. I lead a team that created multiple baskets with intricate flower patterns on them, each basket with a unique style and design, several scrolls, and also created a unique bed framed in flowers that fit into a column designed by our scenic designer and our technical director. I also sourced bags and small props for each individual character seen in the show.",
-      "images": [
-        "/images/midsummer-nights-dream-08.jpg",
-        "/images/screenshot-2026-12-20-at-1-12-35-am.png",
-        "/images/screenshot-2026-12-20-at-12-03-51-am.png",
-        "/images/midsummer-nights-dream-17.jpg",
-        "/images/screenshot-2026-12-20-at-12-04-46-am.png",
-        "/images/screenshot-2026-12-20-at-12-04-25-am.png",
-        "/images/screenshot-2026-12-20-at-12-05-54-am.png",
-        "/images/screenshot-2026-12-20-at-1-13-18-am.png",
-        "/images/screenshot-2026-12-20-at-1-13-30-am.png",
-        "/images/screenshot-2026-12-20-at-1-13-50-am.png",
-        "/images/screenshot-2026-12-20-at-1-17-17-am.png",
-        "/images/screenshot-2026-12-20-at-1-17-45-am.png",
-        "/images/screenshot-2026-12-20-at-1-18-02-am.png",
-        "/images/screenshot-2026-12-20-at-1-19-30-am.png",
-        "/images/screenshot-2026-12-20-at-1-19-43-am.png",
-        "/images/screenshot-2026-12-20-at-1-20-50-am.png",
-        "/images/screenshot-2026-12-20-at-1-21-30-am.png",
-        "/images/screenshot-2026-12-20-at-12-03-51-am-1.png",
-        "/images/screenshot-2026-12-20-at-1-21-44-am.png",
-        "/images/screenshot-2026-12-20-at-1-22-13-am.png",
-        "/images/screenshot-2026-12-20-at-1-24-44-am.png",
-        "/images/screenshot-2026-12-20-at-1-25-19-am.png",
-        "/images/screenshot-2026-12-20-at-1-24-18-am.png",
-        "/images/screenshot-2026-12-20-at-1-23-28-am.png",
-        "/images/screenshot-2026-12-20-at-1-22-47-am.png",
-        "/images/screenshot-2026-12-20-at-1-23-52-am.png",
-        "/images/screenshot-2026-12-20-at-12-04-25-am-1.png",
-        "/images/screenshot-2026-12-20-at-12-04-46-am-1.png",
-        "/images/screenshot-2026-12-20-at-12-05-54-am-1.png",
-        "/images/tempimagez4inyl.jpg",
-        "/images/tempimage5bsdnf.jpg",
-        "/images/tempimage5vbbkv.jpg",
-        "/images/tempimage4ekppw.jpg",
-        "/images/tempimageyeteqr.jpg",
-        "/images/tempimager2g6na.jpg",
-        "/images/tempimage8k7ysg.jpg",
-        "/images/tempimage5plqhs.jpg",
-        "/images/tempimagehqvew5.jpg",
-        "/images/tempimaget1z0uo.jpg",
-        "/images/tempimagel5ygb0.jpg",
-        "/images/tempimageanr8ih.jpg",
-        "/images/tempimagemnwefk.jpg",
-        "/images/tempimagec7vtej.jpg",
-        "/images/tempimagezurpex.jpg",
-        "/images/tempimagetvmlcu.jpg",
-        "/images/tempimageqehwil.jpg",
-        "/images/tempimage4bn4jo.jpg",
-        "/images/tempimageyas0om.jpg",
-        "/images/tempimagezoazey.jpg",
-        "/images/tempimagefei2hh.jpg",
-        "/images/tempimagefstvmh.jpg"
-      ]
+      "director": "Director: Logan Sledge",
+      "description": "Properties design. Add production photographs and a short description of your contributions here.",
+      "images": []
     },
     {
       "title": "Last Summer at Bluefish Cove",
@@ -243,35 +77,9 @@
         "props",
         "scenic"
       ],
-      "director": "Director: Emma Greer\nTechnical Director: Kaleigh Graham\nScenic Design: Mina Wendt\nProperties Designer: Mack Grant\nLighting Designer: Abbie Phelan\nCostume Design: Channing Hall",
-      "description": "Assistant properties work and scenic art. For this show I assisted the properties designer and scenic designer in decorating and bringing the main house seen in the show to life. I assisted in gathering and placing set decorations seen on the set, along with helping the scenic designer paint the house. ",
-      "images": [
-        "/images/last-summer-11.jpg",
-        "/images/screenshot-2026-12-20-at-12-56-55-am.png",
-        "/images/screenshot-2026-12-20-at-12-57-17-am.png",
-        "/images/last-summer-2.jpg",
-        "/images/last-summer-7.jpg",
-        "/images/last-summer-12.jpg",
-        "/images/2025-img-0821.jpg",
-        "/images/screenshot-2026-12-20-at-12-54-01-am.png",
-        "/images/last-summer-3.jpg",
-        "/images/last-summer-10.jpg",
-        "/images/last-summer-14.jpg",
-        "/images/last-summer-13.jpg",
-        "/images/last-summer-15.jpg",
-        "/images/screenshot-2026-12-20-at-12-54-34-am.png",
-        "/images/last-summer-16.jpg",
-        "/images/last-summer-17.jpg",
-        "/images/last-summer-5.jpg",
-        "/images/20250409-003407000-ios-1.jpg",
-        "/images/tempimagehgz782.jpg",
-        "/images/20250409-015834000-ios-1.jpg",
-        "/images/tempimageocv5lv.jpg",
-        "/images/tempimagedf4c9b.jpg",
-        "/images/tempimagejgrm68.jpg",
-        "/images/tempimage1e49xk.jpg",
-        "/images/tempimagecrhlxv.jpg"
-      ]
+      "director": "Properties Designer: Mack Grant • Scenic Design: Mina Wendt",
+      "description": "Assistant properties work and scenic art. Add photographs and describe your specific responsibilities here.",
+      "images": []
     },
     {
       "title": "Little Women",
@@ -282,23 +90,9 @@
         "props",
         "scenic"
       ],
-      "director": "Director: Tessa VanderKuy\nTechnical Director: Alan Berry\nScenic Design: Kennedy Wilcher\nProperties Designer: Barbara Manno \nLighting Designer: Abbie Phelan\nCostumes Designers: Shantell Gardner and Caroline Armagost",
-      "description": "Assistant properties work and scenic art. I assisted in helping to source period looking props and set dressings for this show. I also assisted in helping to paint the set, and helping to age several set pieces.",
-      "images": [
-        "/images/screenshot-2026-12-19-at-10-35-46-pm.png",
-        "/images/screenshot-2026-12-19-at-10-34-42-pm.png",
-        "/images/screenshot-2026-12-19-at-10-35-03-pm.png",
-        "/images/screenshot-2026-12-19-at-10-35-30-pm.png",
-        "/images/screenshot-2026-12-19-at-10-37-43-pm.png",
-        "/images/screenshot-2026-12-19-at-10-38-39-pm.png",
-        "/images/screenshot-2026-12-19-at-10-39-41-pm.png",
-        "/images/screenshot-2026-12-19-at-10-40-00-pm.png",
-        "/images/screenshot-2026-12-19-at-10-40-47-pm.png",
-        "/images/screenshot-2026-12-19-at-10-41-24-pm.png",
-        "/images/screenshot-2026-12-19-at-10-50-23-pm.png",
-        "/images/screenshot-2026-12-19-at-10-49-48-pm.png",
-        "/images/tempimageyte79p.jpg"
-      ]
+      "director": "Properties Designer: Barbara Manno • Scenic Design: Kennedy Wilcher",
+      "description": "Assistant properties work and scenic art. Add photographs and describe your specific responsibilities here.",
+      "images": []
     },
     {
       "title": "Metamorphoses",
@@ -308,25 +102,9 @@
       "roles": [
         "props"
       ],
-      "director": "Director: Jared Watson\nScenic Design: Alan Berry\nProperties Design: Kaeleigh Graham\nLighting Design: Kennedy Wilcher\nCostume Design: Sofia Poliakova and Caroline Armagost",
-      "description": "Assistant properties work. I assisted the properties designer in gathering, sourcing, and creating props for this production. Helping to create small props, and also building a stylized bow and arrow for the show.",
-      "images": [
-        "/images/image-4.jpeg",
-        "/images/screenshot-2026-12-20-at-12-42-27-am.png",
-        "/images/screenshot-2026-12-20-at-12-41-07-am.png",
-        "/images/screenshot-2026-12-20-at-12-41-27-am.png",
-        "/images/image-1.jpeg",
-        "/images/image-2.jpeg",
-        "/images/image-3.jpeg",
-        "/images/image-5.jpeg",
-        "/images/image-6.jpeg",
-        "/images/image-8.jpeg",
-        "/images/screenshot-2026-12-19-at-10-22-07-pm.png",
-        "/images/screenshot-2026-12-19-at-10-22-39-pm.png",
-        "/images/screenshot-2026-12-19-at-10-23-06-pm.png",
-        "/images/screenshot-2026-12-19-at-10-23-38-pm.png",
-        "/images/image.jpeg"
-      ]
+      "director": "Properties Designer: Kaeleigh Graham",
+      "description": "Assistant properties work. Add production photographs and a short description of your contributions here.",
+      "images": []
     }
   ],
   "skills": [
@@ -372,7 +150,9 @@
       "items": [
         "Props team leadership",
         "Task delegation",
-        "Prop storage organization & inventory"
+        "Prop storage organization & inventory",
+        "Technical rehearsals",
+        "Strike"
       ]
     },
     {
@@ -388,21 +168,20 @@
       ]
     },
     {
-      "group": "Shop Skills",
+      "group": "Shop & Stage Combat",
       "items": [
         "Power tools",
         "Hand tools",
         "Surface preparation & finishing",
-        "Painting"
-      ]
-    },
-    {
-      "group": "Stage Combat",
-      "items": [
         "Stage combat experience",
         "Fight choreography experience",
         "Stage combat weapon maintenance"
       ]
     }
-  ]
+  ],
+  "hero_image": "/images/skull-hero.jpg",
+  "props_image": "/images/microphone-props.jpg",
+  "scenic_image": "/images/rock-scenic.jpg",
+  "props_misc_projects": [],
+  "scenic_misc_projects": []
 }
