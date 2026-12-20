@@ -1,0 +1,75 @@
+media:
+  input: images
+  output: /images
+  categories: [image]
+  rename: safe
+
+content:
+  - name: portfolio
+    label: Portfolio content
+    type: file
+    path: portfolio.json
+    fields:
+      - name: name
+        label: Name
+        type: string
+      - name: subtitle
+        label: Professional title
+        type: string
+      - name: location
+        label: Location
+        type: string
+      - name: email
+        label: Contact email
+        type: string
+      - name: intro
+        label: Introduction
+        type: text
+      - name: education
+        label: Education
+        type: text
+      - name: productions
+        label: Productions
+        type: object
+        list: true
+        fields:
+          - name: title
+            label: Production title
+            type: string
+          - name: year
+            label: Year
+            type: string
+          - name: venue
+            label: Venue
+            type: string
+          - name: credit
+            label: Your credit
+            type: string
+          - name: roles
+            label: Categories (props or scenic)
+            type: string
+            list: true
+          - name: director
+            label: Director and design credits
+            type: text
+          - name: description
+            label: Project description
+            type: text
+          - name: images
+            label: Production photographs
+            type: image
+            options:
+              multiple: { max: 12 }
+              unique: true
+      - name: skills
+        label: Skills
+        type: object
+        list: true
+        fields:
+          - name: group
+            label: Skill category
+            type: string
+          - name: items
+            label: Skills
+            type: string
+            list: true
