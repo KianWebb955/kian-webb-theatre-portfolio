@@ -1,19 +1,24 @@
-KIAN WEBB — THEATRE PORTFOLIO
+KIAN WEBB THEATRE PORTFOLIO — PAGES CMS UPDATE
 
-PREVIEW
-1. Unzip this folder.
-2. Open index.html in Chrome, Safari, Firefox, or Edge.
+This package adds Pages CMS editing while preserving the existing website design.
 
-EDIT YOUR WEBSITE
-Open portfolio.js in a plain-text/code editor (VS Code is free). You can edit the introduction, contact details, education, production credits, descriptions, and skills there. Each production is already set up as its own clickable project.
+FILES TO UPLOAD TO THE ROOT OF YOUR GITHUB REPOSITORY (main branch):
+- .pages.yml       Pages CMS editor configuration (hidden dot-file)
+- portfolio.json   Editable portfolio content
+- script.js        Updated site script that reads portfolio.json
+- index.html       Updated page script reference
 
-ADD YOUR OWN PHOTOS
-1. Put image files (JPG, PNG, or WebP) in the images folder.
-2. Open portfolio.js and find the production you want to add a photo to.
-3. Replace images: [] with images: ["images/your-photo.jpg"]. For multiple photos, use images: ["images/photo-one.jpg", "images/photo-two.jpg"].
-4. Save and refresh the page. The first image is used as the project thumbnail; all images appear in the project detail gallery.
+Do not replace style.css. Keep the images folder. The old portfolio.js is no longer used; it can remain in the repository harmlessly.
 
-PUBLISH FOR FREE WITH A FREE ADDRESS
-GitHub Pages provides free static website hosting and a free address ending in github.io. Create a free account at https://github.com, create a public repository named kian-webb-portfolio, upload the contents of this folder (not the enclosing folder), then open Settings > Pages. Under Build and deployment choose Deploy from a branch, select main and /(root), and save. GitHub will publish the site at https://YOUR-USERNAME.github.io/kian-webb-portfolio/ (replace YOUR-USERNAME with your GitHub username). Publishing may take a few minutes. You can edit files and upload new photos through the repository whenever you want; the site updates after GitHub Pages rebuilds.
+GITHUB UPLOAD STEPS
+1. Open https://github.com/KianWebb955/kian-webb-theatre-portfolio
+2. Click Add file, then Upload files.
+3. Drag in the four files listed above. Make sure .pages.yml is included (it starts with a dot).
+4. Commit directly to main.
+5. Wait for Cloudflare to deploy the new commit.
 
-The site excludes Gentleman Death’s Shocktale as requested. Assistant Properties credits are labelled as assistant work. All production photo areas are placeholders until you add your own images.
+PAGES CMS
+Open https://app.pagescms.org, open this repository, and select Portfolio content. You can edit the introduction, contact details, education, productions, credits, descriptions, skills, and upload/select production photos. Saving in Pages CMS commits to GitHub; Cloudflare should redeploy after the push.
+
+IMAGE NOTE
+Pages CMS uploads photos into the repository's images folder and saves their public /images/... paths in portfolio.json. The website displays the first image on each project card and all selected images in its project detail view.
