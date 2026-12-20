@@ -1,3 +1,4 @@
+
 media:
   input: images
   output: /images
@@ -46,7 +47,7 @@ content:
             label: Your credit
             type: string
           - name: roles
-            label: Categories (props or scenic)
+            label: Categories
             type: string
             list: true
           - name: director
@@ -57,6 +58,40 @@ content:
             type: text
           - name: images
             label: Production photographs
+            type: image
+            options:
+              multiple: { max: 100 }
+              unique: true
+      - name: props_misc_projects
+        label: Properties Miscellaneous Projects
+        type: object
+        list: true
+        fields:
+          - name: title
+            label: Project title
+            type: string
+          - name: description
+            label: Project description
+            type: text
+          - name: images
+            label: Project photographs
+            type: image
+            options:
+              multiple: { max: 100 }
+              unique: true
+      - name: scenic_misc_projects
+        label: Scenic Art Miscellaneous Projects
+        type: object
+        list: true
+        fields:
+          - name: title
+            label: Project title
+            type: string
+          - name: description
+            label: Project description
+            type: text
+          - name: images
+            label: Project photographs
             type: image
             options:
               multiple: { max: 100 }
