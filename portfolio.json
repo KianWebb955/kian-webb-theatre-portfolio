@@ -15,8 +15,7 @@
         "scenic"
       ],
       "director": "Scenic Design: Kennedy Wilcher",
-      "description": "Scenic painting and art work supporting the production’s visual environment.",
-      "images": []
+      "description": "Scenic painting and art work supporting the production’s visual environment."
     },
     {
       "title": "How to Make Friends and Then Kill Them",
@@ -28,8 +27,7 @@
         "scenic"
       ],
       "director": "Properties direction: Harrison Starrett • Scenic Design: Mina Wendt",
-      "description": "Properties work and scenic art for the production. Add photographs and describe specific builds, finishes, and backstage work here.",
-      "images": []
+      "description": "Properties work and scenic art for the production. Add photographs and describe specific builds, finishes, and backstage work here."
     },
     {
       "title": "The Complete Works of William Shakespeare (Abridged) [Revised] [Again]",
@@ -40,8 +38,7 @@
         "props"
       ],
       "director": "Director: Anne Brown Peterson",
-      "description": "Properties design and production support. Add photographs and notes about sourcing, construction, and finishing here.",
-      "images": []
+      "description": "Properties design and production support. Add photographs and notes about sourcing, construction, and finishing here."
     },
     {
       "title": "Men on Boats",
@@ -53,8 +50,7 @@
         "scenic"
       ],
       "director": "Director: Emma Greer • Scenic Design: Kennedy Wilcher",
-      "description": "Properties and scenic art. Add photographs of the oars, barrel, pots, shotgun, aging, and other production work as desired.",
-      "images": []
+      "description": "Properties and scenic art. Add photographs of the oars, barrel, pots, shotgun, aging, and other production work as desired."
     },
     {
       "title": "A Midsummer Night’s Dream",
@@ -65,8 +61,7 @@
         "props"
       ],
       "director": "Director: Logan Sledge",
-      "description": "Properties design. Add production photographs and a short description of your contributions here.",
-      "images": []
+      "description": "Properties design. Add production photographs and a short description of your contributions here."
     },
     {
       "title": "Last Summer at Bluefish Cove",
@@ -78,8 +73,7 @@
         "scenic"
       ],
       "director": "Properties Designer: Mack Grant • Scenic Design: Mina Wendt",
-      "description": "Assistant properties work and scenic art. Add photographs and describe your specific responsibilities here.",
-      "images": []
+      "description": "Assistant properties work and scenic art. Add photographs and describe your specific responsibilities here."
     },
     {
       "title": "Little Women",
@@ -91,8 +85,7 @@
         "scenic"
       ],
       "director": "Properties Designer: Barbara Manno • Scenic Design: Kennedy Wilcher",
-      "description": "Assistant properties work and scenic art. Add photographs and describe your specific responsibilities here.",
-      "images": []
+      "description": "Assistant properties work and scenic art. Add photographs and describe your specific responsibilities here."
     },
     {
       "title": "Metamorphoses",
@@ -102,9 +95,32 @@
       "roles": [
         "props"
       ],
-      "director": "Properties Designer: Kaeleigh Graham",
+      "director": "Director: Jared Watson: \nScenic Designer: Alan Berry\nProperties Design: Kaeleigh Graham\nLighting Design: Kennedy Wilcher\nCostumes Design: Sofia Poliakova and Caroline Armagost",
       "description": "Assistant properties work. Add production photographs and a short description of your contributions here.",
-      "images": []
+      "props_images": [
+        "/images/screenshot-2026-12-19-at-10-22-07-pm-2.png",
+        "/images/screenshot-2026-12-19-at-10-22-39-pm-1.png",
+        "/images/screenshot-2026-12-19-at-10-23-06-pm-1.png",
+        "/images/screenshot-2026-12-19-at-10-23-38-pm-1.png",
+        "/images/screenshot-2026-12-19-at-10-23-58-pm.png",
+        "/images/screenshot-2026-12-19-at-10-24-23-pm.png",
+        "/images/screenshot-2026-12-19-at-10-25-45-pm.png",
+        "/images/screenshot-2026-12-19-at-10-26-49-pm.png",
+        "/images/screenshot-2026-12-19-at-10-27-23-pm.png",
+        "/images/screenshot-2026-12-19-at-10-27-46-pm.png",
+        "/images/screenshot-2026-12-20-at-12-41-07-am.png",
+        "/images/screenshot-2026-12-20-at-12-42-27-am.png",
+        "/images/screenshot-2026-12-20-at-12-41-27-am.png",
+        "/images/image-1.jpeg",
+        "/images/image-2.jpeg",
+        "/images/image-3.jpeg",
+        "/images/image-4.jpeg",
+        "/images/image-5.jpeg",
+        "/images/image-8.jpeg",
+        "/images/image-7.jpeg",
+        "/images/image-6.jpeg",
+        "/images/image.jpeg"
+      ]
     }
   ],
   "skills": [
@@ -178,10 +194,5 @@
         "Stage combat weapon maintenance"
       ]
     }
-  ],
-  "hero_image": "/skull-hero.jpg",
-  "props_image": "/microphone-props.jpg",
-  "scenic_image": "/rock-scenic.jpg",
-  "props_misc_projects": [],
-  "scenic_misc_projects": []
+  ]
 }
