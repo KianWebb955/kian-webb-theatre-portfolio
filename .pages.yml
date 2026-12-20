@@ -56,8 +56,20 @@ content:
           - name: description
             label: Project description
             type: text
+          - name: props_images
+            label: Properties photographs
+            type: image
+            options:
+              multiple: { max: 100 }
+              unique: true
+          - name: scenic_images
+            label: Scenic Art photographs
+            type: image
+            options:
+              multiple: { max: 100 }
+              unique: true
           - name: images
-            label: Production photographs
+            label: Older shared photographs (optional)
             type: image
             options:
               multiple: { max: 100 }
