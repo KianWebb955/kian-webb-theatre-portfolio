@@ -179,9 +179,9 @@
       ]
     }
   ],
-  "hero_image": "/images/skull-hero.jpg",
-  "props_image": "/images/microphone-props.jpg",
-  "scenic_image": "/images/rock-scenic.jpg",
+  "hero_image": "/skull-hero.jpg",
+  "props_image": "/microphone-props.jpg",
+  "scenic_image": "/rock-scenic.jpg",
   "props_misc_projects": [],
   "scenic_misc_projects": []
 }
