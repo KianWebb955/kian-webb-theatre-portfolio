@@ -471,18 +471,52 @@
   "props_misc_projects": [
     {
       "title": "Microphone - Centenary College Demlabs",
-      "description": "An old style microphone I built for a student directed project. The base of it is a microphone stand, the microphone top part is built to be removable so that we can reuse it for other productions. It is built primarily from a mix of pvc couplings, an old net frame, parts off a pulley system, an old wire, and some metal mesh, with \"springs\" made from bailing wire, along with a few other small parts from around the shop, and then painted and aged.",
+      "description": "An old style microphone I built for a student directed project. The base of it is a microphone stand, the microphone top part is built to be removable so that we can reuse it for future productions.",
       "images": [
-        "/images/tempimagein2nso.jpg",
         "/images/tempimagewyantq.jpg",
+        "/images/tempimagein2nso.jpg",
         "/images/tempimageq7uwuu.jpg",
         "/images/tempimagegr6i1p.jpg"
+      ]
+    },
+    {
+      "title": "Boots - Costume Piece",
+      "description": "Boots I aged for a part of a costume for a haunted house I was working with",
+      "images": [
+        "/images/tempimageh6fouj.jpg",
+        "/images/tempimagey99fkz.jpg"
+      ]
+    },
+    {
+      "title": "Skulls - Paint Studies",
+      "description": "Two skulls I did, the first in 2024, the second in 2026. Both were done as paint studies to research and practice paint techniques.",
+      "images": [
+        "/images/tempimagerpdjn4.jpg",
+        "/images/tempimage1oatht.jpg"
+      ]
+    },
+    {
+      "title": "Replica Prop - Blaster",
+      "description": "Replica blaster of Boba Fett's blaster from Star Wars: Return of the Jedi. 3d printed by Traywick Designs, assembled, modified, and painted by me.",
+      "images": [
+        "/images/tempimagedmabd3.jpg",
+        "/images/tempimage9janys.jpg"
+      ]
+    },
+    {
+      "title": "Replica Prop - Phantom of the Opera - Skull Staff",
+      "description": "A redesign of the staff seen in the show Phantom of the Opera, assembled using a wooden dowel, skull and snake sculpted by me using air dry clay, with tin foil as supports. Painted by me.",
+      "images": [
+        "/images/tempimageunf7wm.jpg",
+        "/images/tempimage0pqfwo.jpg",
+        "/images/tempimages8ma1t.jpg",
+        "/images/tempimage69yphw.jpg"
       ]
     }
   ],
   "scenic_misc_projects": [
     {
-      "title": "Wooden Cart for Gentleman Death's Shocktale: 100 Hounds of Hell ",
+      "title": "Circus Cart for Gentleman Death's Shocktale: 100 Hounds of Hell ",
       "description": "A cart that I built from scratch, and painted.",
       "images": [
         "/images/tempimage8oqf6c.jpg",
