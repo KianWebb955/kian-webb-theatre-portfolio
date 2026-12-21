@@ -3,7 +3,7 @@ window.PORTFOLIO = {
   subtitle: "Properties • Scenic Art • Technical Theatre",
   location: "Shreveport, Louisiana",
   email: "kianlokiwebb@gmail.com",
-  intro: "I’m a theatre artist focused on properties, fabrication, and scenic art. My work combines practical problem-solving with a hands-on approach to building, finishing, and supporting the visual world of a production.",
+  intro: "I’m a theatre artist focused on properties, fabrication, and scenic art. My work combines practical problem solving with a hands on approach to building, finishing, and supporting the visual world of a production.",
   education: "Theatre, Centenary College of Louisiana • Expected graduation May 2028",
   productions: [
     {title:"Everybody",year:"2026",venue:"Marjorie Lyons Playhouse",credit:"Scenic Artist",roles:["scenic"],director:"Scenic Design: Kennedy Wilcher",description:"Scenic painting and art work supporting the production’s visual environment.",images:[]},
