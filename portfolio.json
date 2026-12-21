@@ -468,6 +468,37 @@
       ]
     }
   ],
+  "props_misc_projects": [
+    {
+      "title": "Microphone - Centenary College Demlabs",
+      "description": "An old style microphone I built for a student directed project. The base of it is a microphone stand, the microphone top part is built to be removable so that we can reuse it for other productions. It is built primarily from a mix of pvc couplings, an old net frame, parts off a pulley system, an old wire, and some metal mesh, with \"springs\" made from bailing wire, along with a few other small parts from around the shop, and then painted and aged.",
+      "images": [
+        "/images/tempimagein2nso.jpg",
+        "/images/tempimagewyantq.jpg",
+        "/images/tempimageq7uwuu.jpg",
+        "/images/tempimagegr6i1p.jpg"
+      ]
+    }
+  ],
+  "scenic_misc_projects": [
+    {
+      "title": "Wooden Cart for Gentleman Death's Shocktale: 100 Hounds of Hell ",
+      "description": "A cart that I built from scratch, and painted.",
+      "images": [
+        "/images/tempimage8oqf6c.jpg",
+        "/images/tempimagefwxji0.jpg",
+        "/images/tempimageqbx9f2.jpg",
+        "/images/tempimagea2fssr.jpg"
+      ]
+    },
+    {
+      "title": "Rock - Centenary College Demlabs",
+      "description": "A part of the wall that I cut off from and repaired from Men on Boats, and repainted for a student directed project.",
+      "images": [
+        "/images/tempimagexkjajh.jpg"
+      ]
+    }
+  ],
   "skills": [
     {
       "group": "Properties",
