@@ -23,6 +23,15 @@ content:
       - name: email
         label: Contact email
         type: string
+      - name: hero_image
+        label: Hero photograph
+        type: string
+      - name: props_image
+        label: Properties featured photograph
+        type: string
+      - name: scenic_image
+        label: Scenic art featured photograph
+        type: string
       - name: intro
         label: Introduction
         type: text
